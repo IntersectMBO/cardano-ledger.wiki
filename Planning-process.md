@@ -5,7 +5,7 @@ The purpose of this page is to document how the team does its work. It is a *pre
 This document is expected to change, and changes made to it should align with the following goals:
 
   - This page should be accurate. Things should be added to it only when people have already agreed to them.
-  - It should be complete. The things described within should be sufficient to enable us to do what is required of us. This includes the specific work to be done and information about planning a progress.
+  - It should be complete. The things described within should be sufficient to enable us to do what is required of us. This includes the specific work to be done and information about planning and progress.
   - It should be minimal. Things that aren't necessary for us to do what we need to do shouldn't make it in here.
 
 # Prerequisites
