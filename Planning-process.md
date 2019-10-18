@@ -30,3 +30,9 @@ This is a weekly meeting on Friday. The goal of the meeting is to discuss how we
 Each week someone will be nominated to run the meeting. This person is responsible for collecting the topics to be discussed, ensuring each of them gets discussed as much as necessary (time permitting), and preventing the meeting from drifting to other subjects. The specifics of how each of these are accomplished may vary and are left to the person running it.
 
 If things are identified that we wish we did differently, then we should decide what to do about it and nominate someone to do it. If this involves making changes to this document, the changes should be seen by the team before they are considered finished.
+
+# To do
+
+ - about slack
+
+ - about pair programming
