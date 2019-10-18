@@ -1,6 +1,6 @@
 # About this page
 
-The purpose of this page is to document how the team does its work. It is *prescriptive* document. The things listed are things we've agreed we are obligated to do.
+The purpose of this page is to document how the team does its work. It is a *prescriptive* document. The things listed are things we've agreed we are obligated to do.
 
 This document is expected to change, and changes made to it should align with the following goals:
 
