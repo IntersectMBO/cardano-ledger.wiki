@@ -12,7 +12,7 @@ This document is expected to change, and changes made to it should align with th
 
 In order for this document to achieve its purpose, the following things need to be true:
 
- - Everyone in the team knows what's in here. Furthermore, the contents are [common knowledge](https://en.wikipedia.org/wiki/Common_knowledge_(logic)).
+ - Everyone in the team knows what's in here.
  - The contents are regularly compared to what's really going on.
  - In the event this diverges from real behavior, either the behavior changes or this document changes.
 
