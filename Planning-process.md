@@ -36,3 +36,9 @@ If things are identified that we wish we did differently, then we should decide 
  - about slack
 
  - about pair programming
+
+# Retrospective notes
+
+Since it's often hard to find & retrieve items from Google Docs once they're added, this is a list of notes:
+
+- [2019-11-15](https://docs.google.com/document/d/1ufWdzSD8E-KDvb2G55mndaIrOaQQloyE749Z2fBlEJQ/edit)
