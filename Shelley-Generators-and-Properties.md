@@ -11,17 +11,17 @@
 | RegPool | DONE |
 | RetirePool | DONE |
 | InstantaneousRewards | DONE |
-| "Certs with Script credentials" | **IN PROGRESS** | [#1123](../issues/1123) |
-| "Addresses with both Script/Key credentials" | **IN PROGRESS** | [#1125](../issues/1125) |
+| "Certs with Script credentials" | DONE |  |
+| "Addresses with both Script/Key credentials" | DONE |  |
 | **Protocol Updates** |  |
 | PParams | DONE |
 | Update Proposals | **PARTIALLY DONE** | [#1111](../issues/1111) (add explicit epochs) |
 | **Tx** |  |
 | Inputs | DONE |
 | Single Output | DONE | |
-| Multiple Outputs | **IN PROGRESS** | [#877](../issues/877) |
+| Multiple Outputs | DONE |  |
 | Tx Fees | **TODO** | [#876](../issues/876) |
-| Multi-sig | **IN PROGRESS** | [#873](../issues/873) |
+| Multi-sig | DONE |  |
 | Certificate | DONE | |
 | Multiple Certificates | **TODO** | [#868](../issues/868) |
 | Withdrawals | **TODO** | [#874](../issues/874) |
