@@ -1,6 +1,4 @@
-# Shelley Roadmap
-
-## Generators
+# Generators
 
 | Generator | Status | Issue |
 | ----- | ------ | ---- |
@@ -33,14 +31,14 @@
 | "Hashing with trivial unit" | **TODO** | [#721](../../issues/721) | 
 
 
-## Trace Generators
+# Trace Generators
 
 | Trace Generator | Status | Issue |
 | ----- | ------ | ----- |
 | LEDGER STS | DONE |
 | CHAIN STS | **IN PROGRESS** | [#1064](../../issues/1064) [#1065](../../issues/1065) |
 
-## Properties
+# Properties
 
 | STS | Property | Status | Issue |
 | ---------- | ------ | ----- | ------ |
