@@ -11,7 +11,7 @@
 | RegPool | DONE |
 | RetirePool | DONE |
 | InstantaneousRewards | DONE |
-| "Certs with Script credentials" | **IN PROGRESS** | [#1123](../../issues/1123) |
+| "Certs with Script credentials" | **IN PROGRESS** | [#1123](../issues/1123) |
 | "Addresses with both Script/Key credentials" | **IN PROGRESS** | [#1125](../../issues/1125) |
 | **Protocol Updates** |  |
 | PParams | DONE |
