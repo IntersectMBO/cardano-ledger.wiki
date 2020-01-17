@@ -41,7 +41,7 @@
 # Properties
 
 | STS | Property | Status | Issue |
-| ---------- | ------ | --------- | ---------- |
+| ---------- | ------ | --------------- | ------- |
 | DELEG | rewardZeroAfterReg | DONE |
 | DELEG | credentialRemovedAfterDereg | DONE |
 | DELEG | credentialMappingAfterDelegation | DONE |
