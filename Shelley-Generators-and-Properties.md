@@ -23,8 +23,8 @@
 | Tx Fees | **IN PROGRESS (s5)** | [#876](../issues/876) |
 | Multi-sig | DONE |  |
 | Certificate | DONE | |
-| Multiple Certificates | **TODO** | [#868](../issues/868) |
-| Withdrawals | **TODO** | [#874](../issues/874) |
+| Multiple Certificates |  **IN PROGRESS (s5)** | [#868](../issues/868) |
+| Withdrawals |  **IN PROGRESS (s5)** | [#874](../issues/874) |
 | Updates | **IN PROGRESS (s5)** | [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
 | OCert | **IN PROGRESS (s5)** | [#1113](../issues/1113) | 
@@ -79,7 +79,7 @@
 | POOLREAP | nonNegativeDeposits | **IN PROGRESS (s5)** wire up existing prop | [#1136](../issues/1136) |
 | POOLREAP | constantSumPots | **IN PROGRESS (s5)** wire up existing prop | [#1137](../issues/1137) |
 | "Multi sig" | | DONE | [#499](../issues/499) |
-| "Overlay schedule" | | **TODO** | [#779](../issues/779) |
-| "Ocerts and KES" | | **TODO** | [#1122](../issues/1122) |
+| "Overlay schedule" | |  **IN PROGRESS (s5)** | [#779](../issues/779) |
+| "Ocerts and KES" | |  **IN PROGRESS (s5)** | [#1122](../issues/1122) |
 | "Epoch transtitions" | | **TODO** | [#1116](../issues/1116) |
 
