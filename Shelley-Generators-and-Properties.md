@@ -28,7 +28,7 @@
 | Updates | **IN PROGRESS (s5)** | [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
 | OCert | **IN PROGRESS (s5)** | [#1113](../issues/1113) | 
-| "Hashing with trivial unit" | **TODO** | [#721](../issues/721) | 
+| "Hashing with trivial unit" | <span style="color:red">**TODO**</span> | [#721](../issues/721) | 
 | OCert | **IN PROGRESS (s5)** | [#1113](../issues/1113) | 
 
 # Trace Generators
