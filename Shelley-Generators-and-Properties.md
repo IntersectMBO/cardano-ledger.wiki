@@ -27,9 +27,8 @@
 | Withdrawals |  **IN PROGRESS (s5)** | [#874](../issues/874) |
 | Updates | **IN PROGRESS (s5)** | [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
-| OCert | **IN PROGRESS (s5)** | [#1113](../issues/1113) | 
+| OCert |DONE (s5) | [#1113](../issues/1113) | 
 | "Hashing with trivial unit" | **TODO** | [#721](../issues/721) | 
-| OCert | **IN PROGRESS (s5)** | [#1113](../issues/1113) | 
 
 # Trace Generators
 
@@ -80,6 +79,6 @@
 | POOLREAP | constantSumPots | **IN PROGRESS (s5)** wire up existing prop | [#1137](../issues/1137) |
 | "Multi sig" | | DONE | [#499](../issues/499) |
 | "Overlay schedule" | |  **IN PROGRESS (s5)** | [#779](../issues/779) |
-| "Ocerts and KES" | |  **IN PROGRESS (s5)** | [#1122](../issues/1122) |
+| "Ocerts and KES" | |  **IN PROGRESS (s5)** | [#1122](../issues/1122) [#1173](../issues/1173)|
 | "Epoch transtitions" | | **TODO** | [#1116](../issues/1116) |
 
