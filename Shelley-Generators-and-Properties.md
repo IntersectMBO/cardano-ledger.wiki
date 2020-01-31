@@ -20,12 +20,12 @@
 | Inputs | DONE |
 | Single Output | DONE | |
 | Multiple Outputs | DONE |  |
-| Tx Fees | **IN PROGRESS (s5)** | [#876](../issues/876) |
+| Tx Fees | **IN PROGRESS (s6)** | [#876](../issues/876) |
 | Multi-sig | DONE |  |
 | Certificate | DONE | |
 | Multiple Certificates |  **IN PROGRESS (s5)** | [#868](../issues/868) |
-| Withdrawals |  **IN PROGRESS (s5)** | [#874](../issues/874) |
-| Updates | **IN PROGRESS (s5)** | [#1114](../issues/1114) |
+| Withdrawals |  DONE (s5) | [#874](../issues/874) |
+| Updates | **IN PROGRESS (s5/s6)** | [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
 | OCert |DONE (s5) | [#1113](../issues/1113) | 
 | "Hashing with trivial unit" | **TODO** | [#721](../issues/721) | 
@@ -72,11 +72,11 @@
 | POOL | poolRetireInEpoch | DONE |
 | POOL | poolIsMarkedForRetirement | DONE |
 | POOL | pStateIsInternallyConsistent | DONE |
-| NEWEPOCH | rewardDecreaseEqualsTreasuryRewardPot | **IN PROGRESS (s5)** wire up existing prop  | [#1134](../issues/1134) |
-| NEWEPOCH | circulationDepositsInvariant | **IN PROGRESS (s5)** wire up existing prop | [#1135](../issues/1135) |
-| POOLREAP | removedAfterPoolreap | **IN PROGRESS (s5)** wire up existing prop  | [#878](../issues/878) |
-| POOLREAP | nonNegativeDeposits | **IN PROGRESS (s5)** wire up existing prop | [#1136](../issues/1136) |
-| POOLREAP | constantSumPots | **IN PROGRESS (s5)** wire up existing prop | [#1137](../issues/1137) |
+| NEWEPOCH | rewardDecreaseEqualsTreasuryRewardPot | DONE (s5) | [#1134](../issues/1134) |
+| NEWEPOCH | circulationDepositsInvariant | DONE (s5) | [#1135](../issues/1135) |
+| POOLREAP | removedAfterPoolreap | DONE (s5)  | [#878](../issues/878) |
+| POOLREAP | nonNegativeDeposits | DONE (s5) | [#1136](../issues/1136) |
+| POOLREAP | constantSumPots | DONE (s5) | [#1137](../issues/1137) |
 | "Multi sig" | | DONE | [#499](../issues/499) |
 | "Overlay schedule" | |  **IN PROGRESS (s5)** | [#779](../issues/779) |
 | "Ocerts and KES" | |  **IN PROGRESS (s5)** | [#1122](../issues/1122) [#1173](../issues/1173)|
