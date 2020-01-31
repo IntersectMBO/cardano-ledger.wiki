@@ -35,7 +35,7 @@
 | Trace Generator | Status | Issue |
 | ----- | ------ | ----- |
 | LEDGER STS | DONE |
-| CHAIN STS | DONE | [#1064](../issues/1064) [#1065](../issues/1065) |
+| CHAIN STS | DONE | [#1064](../issues/1064) [#1065](../issues/1065) [#1185](../issues/1185) [#1180](../issues/1180|
 
 # Properties
 
