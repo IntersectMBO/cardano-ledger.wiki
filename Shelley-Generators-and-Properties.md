@@ -15,7 +15,7 @@
 | "Addresses with both Script/Key credentials" | DONE |  |
 | **Protocol Updates** |  |
 | PParams | DONE |
-| Update Proposals | **PARTIALLY DONE** | [#1111](../issues/1111) (add explicit epochs) |
+| Update Proposals | **PARTIALLY DONE** (s6) | [#1111](../issues/1111) (add explicit epochs) |
 | **Tx** |  |
 | Inputs | DONE |
 | Single Output | DONE | |
