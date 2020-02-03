@@ -23,7 +23,7 @@
 | Tx Fees | **IN PROGRESS (s6)** | [#876](../issues/876) |
 | Multi-sig | DONE |  |
 | Certificate | DONE | |
-| Multiple Certificates |  **IN PROGRESS (s5)** | [#868](../issues/868) |
+| Multiple Certificates |  **IN PROGRESS (s5/s6)** | [#868](../issues/868) |
 | Withdrawals |  DONE (s5) | [#874](../issues/874) |
 | Updates | **IN PROGRESS (s5/s6)** | [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
@@ -78,7 +78,7 @@
 | POOLREAP | nonNegativeDeposits | DONE (s5) | [#1136](../issues/1136) |
 | POOLREAP | constantSumPots | DONE (s5) | [#1137](../issues/1137) |
 | "Multi sig" | | DONE | [#499](../issues/499) |
-| "Overlay schedule" | |  **IN PROGRESS (s5)** | [#779](../issues/779) |
-| "Ocerts and KES" | |  **IN PROGRESS (s5)** | [#1122](../issues/1122) [#1173](../issues/1173)|
+| "Overlay schedule" | |  **IN PROGRESS (s5/s6)** | [#779](../issues/779) |
+| "Ocerts and KES" | |  **IN PROGRESS (s5/s6)** | [#1122](../issues/1122) [#1173](../issues/1173)|
 | "Epoch transtitions" | | **TODO** | [#1116](../issues/1116) |
 
