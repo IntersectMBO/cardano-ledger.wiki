@@ -82,7 +82,7 @@
 
 # Remaining work
 
-## **IN PROGRESS** Epoch Transitions
+## (IN PROGRESS) Epoch Transitions
 
 [#1116](../issues/1116)
 
@@ -92,18 +92,18 @@ Now that we are producing chains that span multiple epochs - we are encountering
 
 Particulary, these are the remaining Predicate failures (although it is possible that a few more arise as we solve these):
 
-* StakePoolNotRegisteredOnKey
-* UnexpectedDepositPot
-* ValueNotConserved
-* WithdrawalsNotInRewards
+* **TODO** StakePoolNotRegisteredOnKey
+* **TODO** UnexpectedDepositPot
+* **TODO** ValueNotConserved
+* **TODO** WithdrawalsNotInRewards
 
 ### Miscellaneous
 
-* classify traces to ensure presence of Epoch Boundaries
+* **TODO** classify traces to ensure presence of Epoch Boundaries
 
-## **TODO** Incorporate non-trivial transaction fees in transaction generation
+## Incorporate non-trivial transaction fees in transaction generation
 
-## **TODO** Hashing with trivial unit 
+## Hashing with trivial unit 
 
 [#721](../issues/721)
 
