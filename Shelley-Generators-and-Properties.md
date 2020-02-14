@@ -80,7 +80,7 @@
 | "Overlay schedule" | |  DONE (s5/s6) | [#779](../issues/779) |
 | "Ocerts and KES" | |  DONE (s5/s6) | [#1122](../issues/1122) [#1173](../issues/1173)|
 
-# Remaining work
+# Remaining work - S7
 
 ## (IN PROGRESS) Epoch Transitions
 
@@ -92,20 +92,33 @@ Now that we are producing chains that span multiple epochs - we are encountering
 
 Particulary, these are the remaining Predicate failures (although it is possible that a few more arise as we solve these):
 
-* **TODO** StakePoolNotRegisteredOnKey
-* **TODO** UnexpectedDepositPot
-* **TODO** ValueNotConserved
-* **TODO** WithdrawalsNotInRewards
+* **TODO** [#1212](../issues/1212) StakePoolNotRegisteredOnKey
+* **TODO** [#1211](../issues/1211) ValueNotConserved
+* **TODO** [#1213](../issues/1213) UnexpectedDepositPot
+* **TODO** [#1214](../issues/1214) WithdrawalsNotInRewards
 
 ### Miscellaneous
 
-* **TODO** classify traces to ensure presence of Epoch Boundaries
+* **TODO** [#1215](../issues/1215) classify traces to ensure presence of Epoch Boundaries
+
+# Remaining work - S8
 
 ## Incorporate non-trivial transaction fees in transaction generation
+
+[#876](../issues/876)
+
+## Generate multiple certs per Tx
+
+[#868](../issues/868)
 
 ## Hashing with trivial unit 
 
 [#721](../issues/721)
 
+# Remaining work - S9
 
+## Misc
+
+* make Debug.tracing/info logging configurable [#1077](../issues/1077)
+* test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
