@@ -18,11 +18,11 @@ Particulary, these are the remaining Predicate failures (although it is possible
 ### Miscellaneous
 
 * **TODO** [#1215](../issues/1215) classify traces to ensure presence of Epoch Boundaries
+* **TODO** [#868](../issues/868) Generate multiple certs per Tx
 
 # Remaining work - S8
 
 * [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
-* [#868](../issues/868) Generate multiple certs per Tx
 * [#721](../issues/721) Hashing with trivial unit 
 
 # Remaining work - S9
