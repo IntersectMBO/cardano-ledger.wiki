@@ -15,7 +15,7 @@
 | "Addresses with both Script/Key credentials" | DONE |  |
 | **Protocol Updates** |  |
 | PParams | DONE |
-| Update Proposals | **PARTIALLY DONE** (s6) | [#1111](../issues/1111) (add explicit epochs) |
+| Update Proposals | DONE (s6) | [#1111](../issues/1111) (add explicit epochs) |
 | **Tx** |  |
 | Inputs | DONE |
 | Single Output | DONE | |
@@ -25,10 +25,9 @@
 | Certificate | DONE | |
 | Multiple Certificates |  **IN PROGRESS (s5/s6)** | [#868](../issues/868) |
 | Withdrawals |  DONE (s5) | [#874](../issues/874) |
-| Updates | **IN PROGRESS (s5/s6)** | [#1114](../issues/1114) |
+| Updates | DONE (s5/s6)| [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
 | OCert |DONE (s5) | [#1113](../issues/1113) | 
-| "Hashing with trivial unit" | **TODO** | [#721](../issues/721) | 
 
 # Trace Generators
 
@@ -78,7 +77,35 @@
 | POOLREAP | nonNegativeDeposits | DONE (s5) | [#1136](../issues/1136) |
 | POOLREAP | constantSumPots | DONE (s5) | [#1137](../issues/1137) |
 | "Multi sig" | | DONE | [#499](../issues/499) |
-| "Overlay schedule" | |  **IN PROGRESS (s5/s6)** | [#779](../issues/779) |
-| "Ocerts and KES" | |  **IN PROGRESS (s5/s6)** | [#1122](../issues/1122) [#1173](../issues/1173)|
-| "Epoch transtitions" | | **TODO** | [#1116](../issues/1116) |
+| "Overlay schedule" | |  DONE (s5/s6) | [#779](../issues/779) |
+| "Ocerts and KES" | |  DONE (s5/s6) | [#1122](../issues/1122) [#1173](../issues/1173)|
+
+# Remaining work
+
+## **IN PROGRESS** Epoch Transitions
+
+[#1116](../issues/1116)
+
+Now that we are producing chains that span multiple epochs - we are encountering the next layer of predicate failures that need to be resolved. This is because Epoch Boundaries place much higher demands on the generators to produce valid chain data. As we resolve these issues, the possibility remains that we find actual bugs in the Spec related to computing the Epoch boundary.
+
+### Predicate failures
+
+Particulary, these are the remaining Predicate failures (although it is possible that a few more arise as we solve these):
+
+* StakePoolNotRegisteredOnKey
+* UnexpectedDepositPot
+* ValueNotConserved
+* WithdrawalsNotInRewards
+
+### Miscellaneous
+
+* classify traces to ensure presence of Epoch Boundaries
+
+## **TODO** Incorporate non-trivial transaction fees in transaction generation
+
+## **TODO** Hashing with trivial unit 
+
+[#721](../issues/721)
+
+
 
