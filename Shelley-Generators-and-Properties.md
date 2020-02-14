@@ -21,17 +21,9 @@ Particulary, these are the remaining Predicate failures (although it is possible
 
 # Remaining work - S8
 
-## Incorporate non-trivial transaction fees in transaction generation
-
-[#876](../issues/876)
-
-## Generate multiple certs per Tx
-
-[#868](../issues/868)
-
-## Hashing with trivial unit 
-
-[#721](../issues/721)
+* [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
+* [#868](../issues/868) Generate multiple certs per Tx
+* [#721](../issues/721) Hashing with trivial unit 
 
 # Remaining work - S9
 
