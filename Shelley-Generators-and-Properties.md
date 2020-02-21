@@ -1,8 +1,8 @@
 # Remaining work - S7 (**IN PROGRESS**)
 
-## Epoch Transitions
+## Epoch Transitions (DONE!)
 
-[#1116](../issues/1116)
+DONE [#1116](../issues/1116)
 
 Now that we are producing chains that span multiple epochs - we are encountering the next layer of predicate failures that need to be resolved. This is because Epoch Boundaries place much higher demands on the generators to produce valid chain data. As we resolve these issues, the possibility remains that we find actual bugs in the Spec related to computing the Epoch boundary.
 
@@ -10,15 +10,16 @@ Now that we are producing chains that span multiple epochs - we are encountering
 
 Particulary, these are the remaining Predicate failures (although it is possible that a few more arise as we solve these):
 
-* **TODO** [#1212](../issues/1212) StakePoolNotRegisteredOnKey
-* **TODO** [#1211](../issues/1211) ValueNotConserved
-* **TODO** [#1213](../issues/1213) UnexpectedDepositPot
-* **TODO** [#1214](../issues/1214) WithdrawalsNotInRewards
+* DONE [#1212](../issues/1212) StakePoolNotRegisteredOnKey
+* DONE [#1211](../issues/1211) ValueNotConserved
+* DONE [#1213](../issues/1213) UnexpectedDepositPot
+* DONE [#1214](../issues/1214) WithdrawalsNotInRewards
 
 ### Miscellaneous
 
-* **TODO** [#1215](../issues/1215) classify traces to ensure presence of Epoch Boundaries
+* DONE [#1215](../issues/1215) classify traces to ensure presence of Epoch Boundaries
 * **TODO** [#868](../issues/868) Generate multiple certs per Tx
+* **TODO** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
 
 # Remaining work - S8
 
