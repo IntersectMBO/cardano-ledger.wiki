@@ -18,14 +18,15 @@ Particulary, these are the remaining Predicate failures (although it is possible
 ### Miscellaneous
 
 * DONE [#1215](../issues/1215) classify traces to ensure presence of Epoch Boundaries
-* **TODO** [#868](../issues/868) Generate multiple certs per Tx
-* **TODO** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
+* DONE [#868](../issues/868) Generate multiple certs per Tx
+* DONE [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
+* DONE [#1230](../issues/1230) Restructure STS's to avoid fall-through transition rules
 
 # Remaining work - S8
 
-* [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
-* [#721](../issues/721) Hashing with trivial unit 
-* [#1230](../issues/1230) Restructure STS's to avoid fall-through transition rules
+* **TODO NB** [#1251](../issues/1251) Poor test performance
+* **TODO** [#721](../issues/721) Hashing with trivial unit 
+* **TODO** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
 
 # Remaining work - S9
 
@@ -54,10 +55,10 @@ Particulary, these are the remaining Predicate failures (although it is possible
 | Inputs | DONE |
 | Single Output | DONE | |
 | Multiple Outputs | DONE |  |
-| Tx Fees | **IN PROGRESS (s6)** | [#876](../issues/876) |
+| Tx Fees | DONE (s6/s7) | [#876](../issues/876) |
 | Multi-sig | DONE |  |
 | Certificate | DONE | |
-| Multiple Certificates |  **IN PROGRESS (s5/s6)** | [#868](../issues/868) |
+| Multiple Certificates |  DONE (s5/s6/s7) | [#868](../issues/868) |
 | Withdrawals |  DONE (s5) | [#874](../issues/874) |
 | Updates | DONE (s5/s6)| [#1114](../issues/1114) |
 | **Block** | DONE | [#1065](../issues/1065) |
