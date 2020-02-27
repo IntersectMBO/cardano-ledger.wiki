@@ -1,4 +1,4 @@
-# Remaining work - S7 (**IN PROGRESS**)
+# S7 (**COMPLETED**)
 
 ## Epoch Transitions (DONE!)
 
@@ -26,12 +26,12 @@ Particulary, these are the remaining Predicate failures (although it is possible
 
 * **TODO NB** [#1251](../issues/1251) Poor test performance
 * **TODO** [#721](../issues/721) Hashing with trivial unit 
-* **TODO** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
+* **TODO - low priority** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
 
 # Remaining work - S9
 
-* make Debug.tracing/info logging configurable [#1077](../issues/1077)
-* test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
+* **TODO** make Debug.tracing/info logging configurable [#1077](../issues/1077)
+* **TODO - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
 # Generators
 
