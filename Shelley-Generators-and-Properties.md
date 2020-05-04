@@ -26,12 +26,12 @@ Particulary, these are the remaining Predicate failures (although it is possible
 
 * **DONE** make Debug.tracing/info logging configurable [#1077](../issues/1077)
 * **DONE - low priority** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
+* **DONE - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
 # Remaining work - S9
 
 * **TODO NB** [#1251](../issues/1251) Poor test performance
 * **TODO** [#721](../issues/721) Hashing with trivial unit 
-* **TODO - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
 # Generators
 
