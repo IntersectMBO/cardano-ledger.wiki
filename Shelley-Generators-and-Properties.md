@@ -21,17 +21,18 @@ Particulary, these are the remaining Predicate failures (although it is possible
 * DONE [#868](../issues/868) Generate multiple certs per Tx
 * DONE [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
 * DONE [#1230](../issues/1230) Restructure STS's to avoid fall-through transition rules
-
-# S8
-
 * **DONE** make Debug.tracing/info logging configurable [#1077](../issues/1077)
 * **DONE - low priority** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
 * **DONE - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
-# Remaining work - S9
+# In Progress - S12
 
 * **TODO NB** [#1251](../issues/1251) Poor test performance
+
+# Remaining work - S13
+
 * **TODO** [#721](../issues/721) Hashing with trivial unit 
+* **TODO NB** run all property tests with increased Trace Lengths (to achieve stronger assurance)
 
 # Generators
 
