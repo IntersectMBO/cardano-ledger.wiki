@@ -23,7 +23,7 @@ Particulary, these are the remaining Predicate failures (although it is possible
 * DONE [#1230](../issues/1230) Restructure STS's to avoid fall-through transition rules
 * DONE make Debug.tracing/info logging configurable [#1077](../issues/1077)
 * DONE [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
-* **DONE - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
+* DONE Test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
 # In Progress - S12
 
