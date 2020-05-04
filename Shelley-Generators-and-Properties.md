@@ -22,15 +22,15 @@ Particulary, these are the remaining Predicate failures (although it is possible
 * DONE [#876](../issues/876) Incorporate non-trivial transaction fees in transaction generation
 * DONE [#1230](../issues/1230) Restructure STS's to avoid fall-through transition rules
 
-# Remaining work - S8
+# S8
 
-* **TODO NB** [#1251](../issues/1251) Poor test performance
-* **TODO** [#721](../issues/721) Hashing with trivial unit 
-* **TODO - low priority** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
+* **DONE** make Debug.tracing/info logging configurable [#1077](../issues/1077)
+* **DONE - low priority** [#1229](../issues/1229)  Unify/abstract the variety of key spaces used in Shelley generators
 
 # Remaining work - S9
 
-* **TODO** make Debug.tracing/info logging configurable [#1077](../issues/1077)
+* **TODO NB** [#1251](../issues/1251) Poor test performance
+* **TODO** [#721](../issues/721) Hashing with trivial unit 
 * **TODO - low priority** test or discard this property `circulationDepositInvariant` [#1135](../issues/1135)
 
 # Generators
