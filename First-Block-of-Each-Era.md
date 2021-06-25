@@ -1,4 +1,4 @@
-# Slot of first b# lock in each Era
+# Slot of first block in each Era
 
 | Era     | Slot Number |
 | --------| ------------|
