@@ -1,7 +1,7 @@
-# Slot of first block in each Era
+# First block of each Era
 
-| Era     | Slot Number |
-| --------| -----------:|
-| Shelley |     4492800 |
-| Allegra |    16588800 |
-| Mary    |    23068800 |
+| Era     | Slot Number | Epoch Number |
+| --------| -----------:| ------------:|
+| Shelley |     4492800 |          209 |
+| Allegra |    16588800 |          236 |
+| Mary    |    23068800 |          251 |
