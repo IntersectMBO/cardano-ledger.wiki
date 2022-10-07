@@ -1,1 +1,1 @@
-Welcome to the cardano-ledger-specs wiki! :ledger:
+Welcome to the cardano-ledger wiki! :ledger:
